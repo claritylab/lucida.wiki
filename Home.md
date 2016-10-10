@@ -1,1 +1,1 @@
-Welcome to the Sirius wiki!
+Welcome to the Lucida wiki!
