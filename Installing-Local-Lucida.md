@@ -9,9 +9,7 @@
       `$cd /tools/`  
       `$make`
 
-3. Open a terminal for each microservice (8 services) or use a tmux session and open a window for each microservice
-
-4. Build each microservice
+3. Build each microservice
     * Calendar Service (CA)  
       `$cd /lucida/calendar/`  
       `$make all`  
@@ -31,33 +29,15 @@
       `$cd /lucida/commandcenter/`  
       `$make all`  
 
-5. Start each server  
-    * Calendar Service (CA)  
-      `$cd /lucida/calendar/`  
-      `$./gradlew run`  
-    * Image Matching Service (IMM)  
-      `$cd /lucida/imagematching/opencv_imm/server/`  
-      `$./imm_server`  
-    * Question Answering Service (QA)  
-      `$cd /lucida/questionanswering/OpenEphyra/`  
-      `$chmod +x start_server.sh`  
-      `$./start_server.sh`  
-    * Image Classification Service (IMC)  
-      `$cd /lucida/djinntonic/imc/`  
-      `$./IMCServer`  
-    * Facial Recognition Service (FACE)  
-      `$cd /lucida/djinntonic/face/`  
-      `$./FACEServer`  
-    * Digit Recognition Service (DIG)  
-      `$cd /lucida/djinntonic/dig/`  
-      `$./DIGServer`  
-    * Automatic Speech Recognition (ASR) *This will take a while*  
-        * Refer to the Adding ASR wiki  
-    * Command Center (CMD)  
-      `$cd /lucida/commandcenter/`  
-      `$source ${PWD}/../../tools/python_2_7_9/bin/activate`  
-      `$python app.py`  
+4. Start all servers
+    * Secure (HTTPS) to enable ASR:  
+      `$cd <top level project directory>`  
+      `$make start_all_secure`  
+      - Follow the prompts to generate self-signed certs  
+    * None secure (HTTP), ASR is not enabled:  
+      `$cd <top level project directory>`  
+      `$make start_all`   
 
-6. Go to http://<host IP addr>:3000 and you should see you instance running there  
+5. Go to `http://<host IP addr>:3000` and you should see you instance running there  
 
-7. Follow this tutorial to test out Learn and Infer within Lucida  
+6. Follow this [tutorial](https://github.com/claritylab/lucida/blob/master/tutorial.pdf) to test out Learn and Infer within Lucida  
