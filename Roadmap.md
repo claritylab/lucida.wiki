@@ -1,7 +1,7 @@
 ### Near-Term:
 - [x] Start all services through TMUX ([PR#177](https://github.com/claritylab/lucida/pull/177))
 - [x] Weather microservice ([PR#176](https://github.com/claritylab/lucida/pull/176))
-- [ ] Music feeling microservice ([PR#173](https://github.com/claritylab/lucida/pull/173))
+- [x] Music feeling microservice ([PR#173](https://github.com/claritylab/lucida/pull/173))
 - [ ] Documentation for adding your own microservice
 - [x] Dynamic/Conditional Routing for a conversational system ([PR#176](https://github.com/claritylab/lucida/pull/176))
 - [ ] Adding REST API for CMD ([#150](https://github.com/claritylab/lucida/issues/150))
