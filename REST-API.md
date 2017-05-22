@@ -1,5 +1,6 @@
-The REST API is in active development and may change drastically. It currently supports only infer and learn. Other features may be added later.
-An [example client](lucida/botframework-interface) for botframework is available.
+The REST API is in active development and may change drastically. It is currently available as [pull request](https://github.com/claritylab/lucida/pull/175). It currently supports only infer and learn. Other features may be added later.
+
+An [example client](https://github.com/KamalGalrani/lucida/tree/command-center-rest-api/lucida/botframework-interface) for botframework is available.
 
 ## Authentication Flow
 
