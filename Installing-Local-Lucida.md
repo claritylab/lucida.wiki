@@ -29,7 +29,7 @@
       `$cd /lucida/commandcenter/`  
       `$make all`  
 
-4. Start all servers
+4. Start all servers (this uses tmux, [here are some example commands](https://gist.github.com/andreyvit/2921703))
     * Secure (HTTPS) to enable ASR:  
       `$cd <top level project directory>`  
       `$make start_all_secure`  
