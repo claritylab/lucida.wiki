@@ -1,6 +1,6 @@
 1. Checkout project from github  
     * git clone https://github.com/claritylab/lucida.git 
-    * git checkout fixes
+    * git checkout master
 
 2. Install dependencies  
     * Add this to the top of install_opencv.sh:  
