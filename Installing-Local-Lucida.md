@@ -14,10 +14,10 @@
       `$cd /lucida/calendar/`  
       `$make all`  
     * Image Matching Service (IMM)  
-      `$cd /lucida/imagematching/opencv_imm/server/  
+      `$cd /lucida/imagematching/opencv_imm/server/ `  
       `$make all`
     * Question Answering Service (QA)  
-      `$cd /lucida/questionanswering/OpenEphyra/`  
+      `$cd /lucida/questionanswering/OpenEphyra/ `
       `$make all`  
     * Djinn Tonic (builds all 3 micro services: IMC, FACE, DIG)  
       `$cd /lucida/djinntonic/`  
