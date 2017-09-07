@@ -12,7 +12,7 @@ This is a one time requirement. To connect client user to Lucida user is necessa
 
 * User logs into Lucida command center (default: http://localhost:3000)
 * User clicks on username and is redirected to profile page. This page lists all connected clients and has a verification message.
-* The client should call `api/add_interface` endpoint with a form containing following fields
+* The client should call `api/add_interface` endpoint with a form containing the following fields:
 
 ```
 interface:     Name of the client. This may contain lower case alphanumeric characters and underscores. This should be fixed for a given client.
@@ -36,7 +36,7 @@ curl -i -X POST -F "interface=facebook" -F "token=eyJhb...jpQ" -F "username=luci
 
 ## Interaction Endpoints
 
-The following endpoints require user to be connected to the interface. The requests to these endpoints should contain a form with following fields apart from endpoint specific fields.
+The following endpoints require user to be connected to the interface. The requests to these endpoints should contain a form with the following fields apart from endpoint specific fields:
 
 ```
 interface:     Name of the client. This may contain lower case alphanumeric characters and underscores. This should be fixed for a given client.
@@ -53,13 +53,13 @@ HTTP 500 :     Internal Server Error. Response may be a JSON string. In that cas
 
 ### Query Knowledge Data (/api/learn/query)
 
-This endpoint lists data learnt through web interface or API. The client should call the endpoint with a form containing following fields.
+This endpoint lists data learnt through web interface or API. The client should call the endpoint with a form containing the following fields:
 
 ```
 type:          'image' or 'text' (Optional. If the field is not 'image' or 'text' or is not defined both image and text will be returned).
 ```
 
-The response JSON on success will contain the following fields.
+The response JSON on success will contain the following fields:
 
 ```
 pictures:      An array of pictures containing 'image_id' (identifier of the image), 'data' (base64 encoded image data), 'label' (image label)
@@ -76,14 +76,14 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" http://localhost
 
 ### Learn Image Data (/api/learn/add_image)
 
-This works the same as add image knowledge endpoint on the web interface. The client should call the endpoint with a form containing following fields.
+This works the same as add image knowledge endpoint on the web interface. The client should call the endpoint with a form containing the following fields:
 
 ```
 label:         Image label.
 file:          Image input.
 ```
 
-The response JSON on success will contain the following fields.
+The response JSON on success will contain the following fields:
 
 ```
 image_id:      Identifier of the image data. This is required to delete or fetch the image.
@@ -97,7 +97,7 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" -F "label=Some L
 
 ### Unlearn Image Data (/api/learn/delete_image)
 
-This works the same as delete image knowledge endpoint on the web interface. The client should call the endpoint with a form containing following fields
+This works the same as delete image knowledge endpoint on the web interface. The client should call the endpoint with a form containing the following fields:
 
 ```
 image_id:      Image id returned from knowledge query or add image.
@@ -113,13 +113,13 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" -F "image_id=ima
 
 ### Learn Text Data (/api/learn/add_text)
 
-This works the same as add text knowledge endpoint on the web interface. The client should call the endpoint with a form containing following fields.
+This works the same as add text knowledge endpoint on the web interface. The client should call the endpoint with a form containing the following fields:
 
 ```
 knowledge:     Text data.
 ```
 
-The response JSON on success will contain the following fields.
+The response JSON on success will contain the following fields:
 
 ```
 text_id:       Identifier of the text data. This is required to delete or fetch the text data.
@@ -133,13 +133,13 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" -F "text_data=Th
 
 ### Learn URL Data (/api/learn/add_url)
 
-This works the same as add URL knowledge endpoint on the web interface. The client should call the endpoint with a form containing following fields.
+This works the same as add URL knowledge endpoint on the web interface. The client should call the endpoint with a form containing the following fields:
 
 ```
 knowledge:     URL.
 ```
 
-The response JSON on success will contain the following fields.
+The response JSON on success will contain the following fields:
 
 ```
 text_id:       Identifier of the text data. This is required to delete or fetch the URL.
@@ -153,7 +153,7 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" -F "text_data=ht
 
 ### Unlearn Text/URL Data (/api/learn/delete_text)
 
-This works the same as delete text/url knowledge endpoint on the web interface. The client should call the endpoint with a form containing following fields
+This works the same as delete text/url knowledge endpoint on the web interface. The client should call the endpoint with a form containing the following fields:
 
 ```
 text_id:       Image id returned from knowledge query or add text or add url.
@@ -169,14 +169,14 @@ curl -i -X POST -F "interface=facebook" -F "username=lucida_fb" -F "text_id=imag
 
 ### Infer messages (/api/infer)
 
-This works the same as infer endpoint on the web interface except that speech input is not supported. The client should call the endpoint with a form containing following fields
+This works the same as infer endpoint on the web interface except that speech input is not supported. The client should call the endpoint with a form containing the following fields:
 
 ```
 speech_input:  The text input for infer.
 file:          Image input for infer. (Optional)
 ```
 
-The response JSON on success will contain the following fields
+The response JSON on success will contain the following fields:
 
 ```
 result:        The result of query
