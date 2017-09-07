@@ -34,10 +34,10 @@
       `$cd <top level project directory>`  
       `$make start_all_secure`  
       - Follow the prompts to generate self-signed certs  
-    * None secure (HTTP), ASR is not enabled:  
+    * Non-secure (HTTP), ASR is not enabled:  
       `$cd <top level project directory>`  
       `$make start_all`   
 
-5. Go to http://\<host IP addr\>:3000 and you should see you instance running there  
+5. Go to http://\<host IP addr\>:3000 and you should see your instance running there  
 
 6. Follow this [tutorial](https://github.com/claritylab/lucida/blob/master/tutorial.pdf) to test out Learn and Infer within Lucida  
